@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HIMATA UBB — Himpunan Mahasiswa Teknik Pertambangan</title>
+  <meta
+    name="description"
+    content="Website resmi Himpunan Mahasiswa Teknik Pertambangan (HIMATA) Universitas Bangka Belitung. HIMATA JAYAMAHE."
+  />
+
+  <!-- Font Google (otomatis fallback ke font sistem jika sedang offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- File CSS utama -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       NAVBAR (Menu Navigasi Atas)
+       Tip: Ganti teks logo atau aktifkan tag <img> jika sudah
+       punya file logo HIMATA di folder assets/logo-himata.png
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand" aria-label="HIMATA UBB Beranda">
+        <div class="brand-mark" aria-hidden="true">
+          <img src="assets/Logo HIMATA.png" alt="Logo HIMATA UBB" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">HIMATA UBB</span>
+          <span class="brand-subtitle">Teknik Pertambangan</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#struktur" class="nav-link">Struktur</a>
+        <a href="#proker" class="nav-link">Proker & Event</a>
+        <a href="#galeri" class="nav-link">Galeri & Berita</a>
+        <a href="#kontak" class="nav-cta">Kotak Aspirasi</a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         1. BERANDA / HERO SECTION
+         ========================================================= -->
+    <section class="hero" id="beranda">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="badge">
+            <span class="badge-dot"></span>
+            Berdiri 27 Juni 2007 • Fakultas Teknik UBB
+          </span>
+
+          <h1>
+            Himpunan Mahasiswa
+            <span class="text-navy">Teknik Pertambangan</span>
+            Universitas Bangka Belitung
+          </h1>
+
+          <p class="hero-desc">
+            Wadah aspirasi, pengembangan keilmuan kebumian, kepemimpinan, dan
+            solidaritas seluruh mahasiswa S-1 Teknik Pertambangan UBB.
+          </p>
+
+          <p class="hero-motto">Motto: <strong>HIMATA JAYAMAHE</strong></p>
+
+          <div class="hero-actions">
+            <a href="#proker" class="btn btn-primary">Lihat Proker & Event</a>
+            <a href="#tentang" class="btn btn-outline">Kenali Sejarah Kami</a>
+          </div>
+        </div>
+
+        <!-- Kartu Visual / Highlight di sisi kanan -->
+        <div class="hero-visual reveal">
+          <div class="hero-card">
+            <div class="hero-card-media">
+              <!-- GANTI: Simpan foto kegiatan/gedung di assets/hero-himata.jpg
+                   lalu aktifkan baris <img> di bawah dan hapus .media-placeholder -->
+              <!-- <img src="assets/hero-himata.jpg" alt="Kegiatan HIMATA UBB" /> -->
+              <div class="media-placeholder media-placeholder-hero">
+                <svg viewBox="0 0 160 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M0 78L38 42L66 64L104 28L134 54L160 36V100H0V78Z" fill="rgba(15,42,74,0.16)" />
+                  <path d="M0 86L46 58L78 76L116 44L160 72V100H0V86Z" fill="rgba(245,158,11,0.28)" />
+                  <circle cx="122" cy="24" r="9" fill="#F59E0B" opacity="0.85" />
+                </svg>
+                <span>Placeholder Foto Utama<br />(<code>assets/hero-himata.jpg</code>)</span>
+              </div>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-item">
+                <span class="stat-value">2007</span>
+                <span class="stat-label">Tahun Berdiri</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">S-1</span>
+                <span class="stat-label">Teknik Pertambangan</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">DAMC</span>
+                <span class="stat-label">Event Nasional</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. TENTANG: SEJARAH, VISI & MISI
+         ========================================================= -->
+    <section class="section section-alt" id="tentang">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Profil Organisasi</span>
+          <h2>Sejarah, Visi & Misi</h2>
+          <p>
+            Mengenal perjalanan dan arah gerak HIMATA UBB sebagai rumah bersama
+            mahasiswa Teknik Pertambangan Universitas Bangka Belitung.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Kolom Kiri: Sejarah, Asas & Tujuan -->
+          <div class="card about-history reveal">
+            <h3>Sejarah Berdirinya HIMATA UBB</h3>
+            <p>
+              <strong>HIMATA UBB</strong> (Himpunan Mahasiswa Teknik Pertambangan
+              Universitas Bangka Belitung) adalah organisasi yang berada di
+              lingkungan Fakultas Teknik UBB yang terbentuk pada tanggal
+              <strong>27 Juni 2007</strong>, berlandaskan <strong>Pancasila dan
+              UUD 1945</strong>. HIMATA UBB bersifat <strong>independen</strong>,
+              artinya terbuka dan berasaskan kekeluargaan serta tidak tergantung
+              pada organisasi sosial kemasyarakatan maupun politik mana pun.
+            </p>
+            <p class="history-paragraph">
+              Sebagai calon sarjana pertambangan yang tergabung dalam Keluarga
+              Mahasiswa UBB, seluruh mahasiswa Jurusan Teknik Pertambangan
+              berhimpun dalam satu ikatan kekeluargaan yang berkewajiban
+              <strong>belajar, berkarya, dan berjuang</strong> atas dasar tanggung
+              jawab dan pengabdian kepada Tuhan, bangsa, tanah air, serta almamater.
+            </p>
+
+            <div class="purpose-block">
+              <span class="mini-label">Tujuan HIMATA UBB</span>
+              <ol class="mission-list purpose-list">
+                <li>
+                  Membentuk mahasiswa Teknik Pertambangan yang bertakwa kepada
+                  Tuhan Yang Maha Esa dan berguna bagi masyarakat, bangsa, dan
+                  negara.
+                </li>
+                <li>
+                  Membina kesadaran sebagai mahasiswa Teknik Pertambangan demi
+                  terwujudnya kesejahteraan, solidaritas, profesionalisme,
+                  kreativitas, dan loyalitas anggota.
+                </li>
+                <li>
+                  Menciptakan dan memelihara ikatan kekeluargaan yang erat di
+                  antara para mahasiswa Program Studi Teknik Pertambangan
+                  Universitas Bangka Belitung serta melangsungkan ikatan yang
+                  kekal setelah tamat belajar.
+                </li>
+                <li>
+                  Membina, mengembangkan, dan menyebarkan kecintaan pada jurusan
+                  Teknik Pertambangan kepada anggota mahasiswa dan masyarakat
+                  pada umumnya.
+                </li>
+              </ol>
+            </div>
+
+            <ol class="timeline">
+              <li>
+                <span class="timeline-year">27 Juni 2007</span>
+                <div class="timeline-body">
+                  <strong>Berdirinya HIMATA UBB</strong>
+                  <p>
+                    Resmi terbentuk dan berkedudukan di Jurusan Teknik
+                    Pertambangan, Fakultas Teknik, Universitas Bangka Belitung.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-year">2017 – 2019</span>
+                <div class="timeline-body">
+                  <strong>Pekan Ilmiah Pertambangan (PIP) & Penguatan SATAM ID</strong>
+                  <p>
+                    Menggelar kompetisi & festival PIP (2017 & 2019) serta
+                    cabang HSMC, dan mengantar SATAM ID meraih Juara Umum 2 SMEN 2019.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-year">2018 – 2020</span>
+                <div class="timeline-body">
+                  <strong>Depati Amir Mining Competition (DAMC) Nasional</strong>
+                  <p>
+                    Menyelenggarakan DAMC serta DAMC II secara daring (2020)
+                    yang diikuti 5 perguruan tinggi dengan 7 cabang lomba.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-year">2023 – Kini</span>
+                <div class="timeline-body">
+                  <strong>Industri, Digitalisasi & Pengabdian Berkelanjutan</strong>
+                  <p>
+                    Aktif melalui Field Trip PT TIMAH Tbk, prestasi Juara Umum
+                    III SMC I 2023, Bina Desa Pojok Baca Kreatif, dan Pelatihan
+                    Drone & Pemetaan (2026).
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Kolom Kanan: Visi & Misi -->
+          <div class="vision-mission-stack reveal">
+            <div class="card vision-card">
+              <span class="mini-label">Visi</span>
+              <p class="vision-text">
+                &ldquo;Terwujudnya HIMATA UBB sebagai organisasi yang berlandaskan
+                nilai kekeluargaan, berintegritas, unggul, dan berdaya saing.&rdquo;
+              </p>
+            </div>
+
+            <div class="card mission-card">
+              <span class="mini-label">Misi</span>
+              <ol class="mission-list">
+                <li>
+                  Menumbuhkan kesadaran dan rasa cinta akan identitas mahasiswa
+                  pertambangan demi terwujudnya solidaritas dan loyalitas sebagai
+                  dasar berorganisasi serta keberlangsungan HIMATA UBB.
+                </li>
+                <li>
+                  Mewujudkan tata kelola organisasi yang efektif melalui sistem
+                  perencanaan dan penentuan kegiatan berhimpun yang aspiratif dan
+                  sinergis dengan kebutuhan anggota.
+                </li>
+                <li>
+                  Mengoptimalkan kompetensi dan keilmuan anggota akan bidang
+                  pertambangan.
+                </li>
+                <li>
+                  Menjalin komunikasi dan keterlibatan aktif yang harmonis antara
+                  pengurus, KM HIMATA, dan IKA HIMATA sebagai upaya memelihara
+                  ikatan kekeluargaan.
+                </li>
+                <li>
+                  Membangun dan memperkuat hubungan dengan pihak eksternal guna
+                  membuka peluang kolaborasi melalui program-program himpunan.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. STRUKTUR KEPENGURUSAN & DEPARTEMEN
+         Data diisi otomatis dari file data.js agar mudah diedit!
+         ========================================================= -->
+    <section class="section" id="struktur">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Organisasi</span>
+          <h2>Struktur Kepengurusan & Departemen</h2>
+          <p id="cabinetSubtitle">
+            <!-- Otomatis diisi dari data.js -->
+          </p>
+        </div>
+
+        <!-- Tombol Filter -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter struktur kepengurusan">
+          <button class="filter-btn active" data-struktur-filter="semua" role="tab" aria-selected="true">
+            Semua
+          </button>
+          <button class="filter-btn" data-struktur-filter="bph" role="tab" aria-selected="false">
+            Pengurus Inti (BPH)
+          </button>
+          <button class="filter-btn" data-struktur-filter="departemen" role="tab" aria-selected="false">
+            Departemen
+          </button>
+          <button class="filter-btn" data-struktur-filter="sejarah" role="tab" aria-selected="false">
+            Ketua dari Masa ke Masa
+          </button>
+        </div>
+
+        <!-- Pengurus Inti (BPH) -->
+        <div class="struktur-block" id="blokBph">
+          <h3 class="subsection-title">Badan Pengurus Harian (BPH)</h3>
+          <div class="bph-grid" id="bphGrid">
+            <!-- Dirender otomatis oleh script.js dari data.js -->
+          </div>
+        </div>
+
+        <!-- Departemen / Divisi -->
+        <div class="struktur-block" id="blokDepartemen">
+          <h3 class="subsection-title">Departemen</h3>
+          <div class="dept-grid" id="deptGrid">
+            <!-- Dirender otomatis oleh script.js dari data.js -->
+          </div>
+        </div>
+
+        <!-- Galeri Ketua Himpunan dari Masa ke Masa (2007 - Sekarang) -->
+        <div class="struktur-block" id="blokKetuaSejarah">
+          <div class="leaders-header">
+            <div>
+              <h3 class="subsection-title no-margin">Galeri Ketua Himpunan (2007 – Sekarang)</h3>
+              <p class="leaders-subtitle">
+                Jejak kepemimpinan HIMATA UBB dari periode pertama hingga saat ini. Klik kartu untuk melihat detail.
+              </p>
+            </div>
+            <button type="button" class="sort-btn" id="toggleKetuaOrder" aria-pressed="false">
+              Urutan: Terlama → Terbaru
+            </button>
+          </div>
+          <div class="leaders-grid" id="leadersGrid">
+            <!-- Dirender otomatis oleh script.js dari data.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. PROGRAM KERJA BESAR & EVENT UNGGULAN
+         ========================================================= -->
+    <section class="section section-alt" id="proker">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Agenda & Kegiatan</span>
+          <h2>Program Kerja Besar & Event</h2>
+          <p>
+            Rangkaian kegiatan unggulan HIMATA UBB di bidang kompetisi nasional,
+            pengembangan keilmuan, kaderisasi, dan pengabdian masyarakat.
+          </p>
+        </div>
+
+        <!-- Event Utama (Spotlight): DAMC -->
+        <article class="spotlight-card reveal">
+          <div class="spotlight-content">
+            <span class="tag tag-gold">Event Nasional Unggulan</span>
+            <h3>Depati Amir Mining Competition (DAMC)</h3>
+            <p>
+              Ajang kompetisi pertambangan tingkat nasional antar-universitas se-Indonesia
+              yang diselenggarakan oleh HIMATA UBB. Mencakup perlombaan keahlian
+              teknik pertambangan, seminar nasional, hingga kegiatan <em>field trip</em>.
+            </p>
+            <div class="spotlight-meta">
+              <span><strong>Skala:</strong> Nasional</span>
+              <span><strong>Format:</strong> Lomba, Seminar & Field Trip</span>
+            </div>
+            <a href="#kontak" class="btn btn-primary">Info & Kolaborasi DAMC</a>
+          </div>
+
+          <div class="spotlight-media">
+            <img src="assets/Damc konser.jpg" alt="Kemeriahan malam puncak Depati Amir Mining Competition (DAMC)" />
+          </div>
+        </article>
+
+        <!-- Grid Proker Besar Lainnya -->
+        <div class="proker-grid" id="prokerGrid">
+          <!-- Dirender otomatis oleh script.js dari data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. GALERI DOKUMENTASI & BERITA KEGIATAN
+         ========================================================= -->
+    <section class="section" id="galeri">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Arsip & Informasi</span>
+          <h2>Galeri Dokumentasi & Berita Kegiatan</h2>
+          <p>
+            Rekam jejak kegiatan serta kabar terbaru dari HIMATA Teknik
+            Pertambangan UBB. Klik foto atau berita untuk melihat detailnya.
+          </p>
+        </div>
+
+        <!-- Bagian Galeri -->
+        <div class="gallery-header reveal">
+          <h3 class="subsection-title no-margin">Galeri Dokumentasi</h3>
+          <div class="filter-bar compact" role="tablist" aria-label="Filter kategori galeri">
+            <button class="filter-btn active" data-galeri-filter="semua" role="tab" aria-selected="true">Semua</button>
+            <button class="filter-btn" data-galeri-filter="event" role="tab" aria-selected="false">Event</button>
+            <button class="filter-btn" data-galeri-filter="akademik" role="tab" aria-selected="false">Akademik</button>
+            <button class="filter-btn" data-galeri-filter="sosial" role="tab" aria-selected="false">Sosial</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Dirender otomatis oleh script.js dari data.js -->
+        </div>
+
+        <!-- Bagian Berita Kegiatan -->
+        <div class="news-section">
+          <h3 class="subsection-title reveal">Berita & Pengumuman Terbaru</h3>
+          <div class="news-grid" id="newsGrid">
+            <!-- Dirender otomatis oleh script.js dari data.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. KOTAK ASPIRASI & KONTAK MEDIA SOSIAL
+         ========================================================= -->
+    <section class="section section-alt" id="kontak">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Terhubung Dengan Kami</span>
+          <h2>Kotak Aspirasi & Kontak</h2>
+          <p>
+            Punya masukan, keluhan perkuliahan, ide kegiatan, atau ajakan kerja
+            sama? Sampaikan langsung melalui kotak aspirasi atau kanal resmi kami.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Kolom Kiri: Info Sekretariat & Medsos -->
+          <div class="contact-info reveal">
+            <div class="card">
+              <h3>Sekretariat & Kanal Resmi</h3>
+              <p class="contact-note">
+                <!-- GANTI: Lengkapi alamat gedung/ruangan sekretariat jika sudah pasti -->
+                Program Studi S-1 Teknik Pertambangan, Fakultas Teknik,<br />
+                Universitas Bangka Belitung — Merawang, Bangka.
+              </p>
+
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-icon" aria-hidden="true">IG</span>
+                  <div>
+                    <strong>Instagram</strong>
+                    <a href="https://instagram.com/himataubb" target="_blank" rel="noopener noreferrer">
+                      @himataubb
+                    </a>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">TT</span>
+                  <div>
+                    <strong>TikTok</strong>
+                    <a href="https://www.tiktok.com/@himataubb" target="_blank" rel="noopener noreferrer">
+                      @himataubb
+                    </a>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">YT</span>
+                  <div>
+                    <strong>YouTube</strong>
+                    <a href="https://www.youtube.com/@himataubb950" target="_blank" rel="noopener noreferrer">
+                      Himata UBB (@himataubb950)
+                    </a>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">@</span>
+                  <div>
+                    <strong>Email Resmi</strong>
+                    <a href="mailto:himatambang@gmail.com">himatambang@gmail.com</a>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">X</span>
+                  <div>
+                    <strong>X (Twitter)</strong>
+                    <a href="https://x.com/HimataUBB" target="_blank" rel="noopener noreferrer">
+                      @HimataUBB
+                    </a>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">BG</span>
+                  <div>
+                    <strong>Blog Resmi (Arsip)</strong>
+                    <a href="https://himatambangubb.blogspot.com/" target="_blank" rel="noopener noreferrer">
+                      himatambangubb.blogspot.com
+                    </a>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">LT</span>
+                  <div>
+                    <strong>Linktree Resmi (DAMC, PIP & Arsip)</strong>
+                    <a href="https://linktr.ee/HIMATAUBB" target="_blank" rel="noopener noreferrer">
+                      linktr.ee/HIMATAUBB
+                    </a>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">WB</span>
+                  <div>
+                    <strong>Website Prodi</strong>
+                    <a href="https://tambang.ubb.ac.id" target="_blank" rel="noopener noreferrer">
+                      tambang.ubb.ac.id
+                    </a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Form Kotak Aspirasi -->
+          <div class="card aspiration-card reveal">
+            <h3>Kirim Aspirasi</h3>
+            <p class="form-helper">
+              Catatan: Versi kerangka ini menyimpan aspirasi sementara di browser
+              kamu (demo). Nanti bisa kita sambungkan ke Google Forms, Formspree,
+              atau Supabase agar langsung masuk ke pengurus.
+            </p>
+
+            <form id="aspirationForm" novalidate>
+              <div class="form-row">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="anonimToggle" />
+                  <span>Kirim sebagai anonim</span>
+                </label>
+              </div>
+
+              <div class="form-two-col" id="identityFields">
+                <div class="form-group">
+                  <label for="nama">Nama Lengkap</label>
+                  <input type="text" id="nama" name="nama" placeholder="Contoh: Budi Santoso" />
+                </div>
+                <div class="form-group">
+                  <label for="nim">NIM (Opsional)</label>
+                  <input type="text" id="nim" name="nim" placeholder="Contoh: 1032xxxxxx" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="kategori">Kategori Aspirasi</label>
+                <select id="kategori" name="kategori" required>
+                  <option value="">Pilih kategori...</option>
+                  <option value="Akademik & Perkuliahan">Akademik & Perkuliahan</option>
+                  <option value="Fasilitas Kampus">Fasilitas Kampus</option>
+                  <option value="Program Kerja & Event">Program Kerja & Event</option>
+                  <option value="Saran & Masukan Umum">Saran & Masukan Umum</option>
+                  <option value="Kerja Sama / Sponsorship">Kerja Sama / Sponsorship</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="pesan">Pesan / Aspirasi</label>
+                <textarea
+                  id="pesan"
+                  name="pesan"
+                  rows="4"
+                  placeholder="Tuliskan aspirasi, saran, atau pesanmu secara jelas dan sopan..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                Kirim Aspirasi
+              </button>
+
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+
+            <!-- Daftar aspirasi yang baru dikirim (tersimpan lokal di browser) -->
+            <div class="saved-aspirations" id="savedAspirationsWrap" hidden>
+              <div class="saved-header">
+                <h4>Riwayat Aspirasi Kamu (Lokal)</h4>
+                <button type="button" class="link-btn" id="clearAspirationsBtn">Hapus semua</button>
+              </div>
+              <ul id="savedAspirationsList"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">HIMATA UBB</strong>
+        <p>Himpunan Mahasiswa Teknik Pertambangan — Universitas Bangka Belitung.</p>
+        <p class="footer-motto">HIMATA JAYAMAHE</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#tentang">Tentang</a>
+        <a href="#struktur">Struktur</a>
+        <a href="#proker">Proker</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Aspirasi</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span id="currentYear"></span> HIMATA UBB. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL LIGHTBOX (untuk Galeri)
+       ========================================================= -->
+  <div class="modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-lg">
+      <button class="modal-close" type="button" aria-label="Tutup tampilan foto" data-close-modal>&times;</button>
+      <div id="lightboxMedia" class="lightbox-media"></div>
+      <div class="modal-body">
+        <span class="tag tag-gold" id="lightboxCategory"></span>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL BERITA (untuk Baca Selengkapnya)
+       ========================================================= -->
+  <div class="modal" id="newsModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="newsModalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" aria-label="Tutup berita" data-close-modal>&times;</button>
+      <div class="modal-body">
+        <div class="news-meta">
+          <span class="tag" id="newsModalCategory"></span>
+          <span class="news-date" id="newsModalDate"></span>
+        </div>
+        <h3 id="newsModalTitle"></h3>
+        <div id="newsModalContent" class="news-modal-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL DETAIL KETUA HIMPUNAN
+       ========================================================= -->
+  <div class="modal" id="leaderModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="leaderModalName">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog leader-modal-dialog">
+      <button class="modal-close" type="button" aria-label="Tutup detail ketua" data-close-modal>&times;</button>
+      <div class="leader-modal-media" id="leaderModalMedia"></div>
+      <div class="modal-body">
+        <div class="news-meta">
+          <span class="tag tag-gold" id="leaderModalPeriod"></span>
+          <span class="news-date" id="leaderModalAngkatan"></span>
+        </div>
+        <h3 id="leaderModalName"></h3>
+        <p class="leader-modal-cabinet" id="leaderModalCabinet"></p>
+        <p id="leaderModalNote"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL DETAIL DEPARTEMEN (Deskripsi, Bidang & Anggota)
+       ========================================================= -->
+  <div class="modal" id="deptModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="deptModalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-lg dept-modal-dialog">
+      <button class="modal-close" type="button" aria-label="Tutup detail departemen" data-close-modal>&times;</button>
+      <div class="modal-body dept-modal-body">
+        <div class="news-meta">
+          <span class="tag tag-gold" id="deptModalCode"></span>
+          <span class="news-date" id="deptModalCount"></span>
+        </div>
+        <h3 id="deptModalTitle"></h3>
+        <p class="dept-modal-subtitle" id="deptModalSubtitle" hidden></p>
+        <p class="dept-modal-desc" id="deptModalDesc"></p>
+
+        <div class="dept-modal-head" id="deptModalHead"></div>
+        <div class="dept-modal-bidang-list" id="deptModalBidangList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Urutan script penting: data.js dulu, baru script.js -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
